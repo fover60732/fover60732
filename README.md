@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there, I'm Afu 👋
 
-<!--
-**fover60732/fover60732** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💊 Pharmacist & Regulatory Affairs | 💻 Python & HealthTech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my profile! I am a pharmaceutical professional transitioning towards healthtech and medical data science. I leverage my regulatory domain knowledge to build open-data solutions and pharmaceutical automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Toolbox
+- **Languages:** Python, SQL (SQLite)
+- **Data & Crawling:** BeautifulSoup4, JSON, Urllib
+- **Frameworks & Tools:** Git, GitHub
+
+---
+
+### 🚀 Featured Side Project
+- 🌍 **[Taiwan-Drug-Package-Insert-Crawler](https://github.com/fover60732)** (Coming soon!)
+  - A lightweight CLI tool that queries TFDA's drug information database using partial/lowercase English brand names.
+  - Implements dynamic HTML parsing (BeautifulSoup) and robust local backup mechanisms for unstable government APIs.
+
+---
+
+### 📫 Connect with me
+- 🎯 **Domain Knowledge:** Pharmaceutical Regulations / PV / GMP / Clinical Pharmacology
+- 💬 Ask me about how to bridge healthcare and programming!
