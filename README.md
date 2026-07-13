@@ -19,7 +19,7 @@ Welcome to my profile! I am a pharmaceutical professional transitioning towards 
 - A cross-disciplinary data analytics tool that dynamically scrapes Taiwan's biotech stock components via `Selenium`.
 - Implements high-speed fuzzy matching (`Pandas`) against the official TFDA drug license dataset, exporting structured multi-sheet Excel reports for commercial and RA analysis.
 
-#### 🌍 [Taiwan-Drug-Package-Insert-Crawler](https://github.com/fover60732) (Uploaded Jun 2026)
+#### 🌍 [Taiwan-Drug-Package-Insert-Crawler](https://github.com/fover60732/Taiwan-Drug-Package-Insert-Crawler) (Uploaded Jun 2026)
 - A lightweight CLI tool that queries TFDA's drug information database using partial/lowercase English brand names.
 - Implements dynamic HTML parsing (BeautifulSoup) and robust local backup mechanisms for unstable government APIs.
 
