@@ -2,29 +2,32 @@
 
 ### 💊 Pharmacist & Regulatory Affairs | 💻 Python & HealthTech Enthusiast
 
-Welcome to my profile! I am a pharmaceutical professional transitioning towards healthtech and medical data science. I leverage my regulatory domain knowledge to build open-data solutions and pharmaceutical automation tools.
+Welcome to my profile! I am a pharmaceutical professional specializing in regulatory affairs, pharmacovigilance, and health technology. I leverage deep pharmaceutical domain expertise and Python programming to architect medical open-data solutions, regulatory analytics pipelines, and clinical web automation tools.
 
 ---
 
 ### 🛠️ Tech Toolbox
 - **Languages:** Python, SQL (SQLite)
-- **Data & Crawling:** Selenium, BeautifulSoup4, Pandas, JSON
-- **Frameworks & Tools:** Git, GitHub, OpenPyXL
+- **Web & Deployment:** Streamlit, Streamlit Community Cloud
+- **Data Engineering & Automation:** Pandas, BeautifulSoup4, Selenium, JSON, OpenPyXL, gdown
+- **Developer Tools:** Git, GitHub, VS Code
 
 ---
 
-### 🚀 Featured Side Projects
+### 🚀 Featured Projects
 
-#### 📊 [Taiwan-Biotech-Stock-TFDA-License-Automation-Matcher](https://github.com/fover60732/Taiwan-Biotech-Stock-TFDA-License-Automation-Matcher) (Uploaded Jul 2026)
-- A cross-disciplinary data analytics tool that dynamically scrapes Taiwan's biotech stock components via `Selenium`.
-- Implements high-speed fuzzy matching (`Pandas`) against the official TFDA drug license dataset, exporting structured multi-sheet Excel reports for commercial and RA analysis.
+#### 💊 [Taiwan-Drug-Package-Insert-Crawler](https://github.com/fover60732/Taiwan-Drug-Package-Insert-Crawler) [![Live Demo](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?style=flat-square&logo=streamlit)](https://taiwan-biotech-stock-tfda-license-automation-matcher-kxpbgagmn.streamlit.app/) (Update Aug 2026)
+- **Modern Full-Stack Medical Lookup System (Web App & CLI Dual Mode)**: Designed for pharmacists, RA specialists, and clinical researchers to cross-reference TFDA drug licenses, indications, ATC classifications, and NHI reimbursement prices.
+- **Dual-Database In-Memory Indexing**: Seamlessly merges TFDA Open Data (`39_5.json`) with NHI Drug Formulary (`CSV`) using normalized hash tables for 0.01s lightning-fast multi-target searches.
+- **Real-Time Clinical Scraper & Fallback Engine**: Dynamically fetches online clinical package inserts (Indications/Dosage) directly from TFDA MCP systems with zero-downtime offline fallback protection.
+- **Integrated Regulatory & HTA Hub**: Embedded interactive quick-access suite covering WHO ATC/DDD, international regulatory authorities (US FDA, EMA, TGA, MHRA, Health Canada), HTA databases (CDA-AMC, PBAC, NICE), and biomedical libraries (PubMed, Embase, Amboss).
 
-#### 🌍 [Taiwan-Drug-Package-Insert-Crawler](https://github.com/fover60732/Taiwan-Drug-Package-Insert-Crawler) (Uploaded Jun 2026)
-- A lightweight CLI tool that queries TFDA's drug information database using partial/lowercase English brand names.
-- Implements dynamic HTML parsing (BeautifulSoup) and robust local backup mechanisms for unstable government APIs.
+#### 📊 [Taiwan-Biotech-Stock-TFDA-License-Automation-Matcher](https://github.com/fover60732/Taiwan-Biotech-Stock-TFDA-License-Automation-Matcher) (Update Jul 2026)
+- **Cross-Disciplinary Market & RA Analytics**: Dynamically scrapes Taiwan's listed biotech & pharmaceutical stock tickers using `Selenium`.
+- **Fuzzy License Matching**: Implements high-speed data matching pipelines (`Pandas`) against national drug license repositories, automatically exporting structured multi-sheet Excel reports for commercial evaluation and regulatory competitive intelligence.
 
 ---
 
 ### 📫 Connect with me
-- 🎯 **Domain Knowledge:** Pharmaceutical Regulations / PV / GMP / Clinical Pharmacology
-- 💬 Ask me about how to bridge healthcare and programming!
+- 🎯 **Domain Expertise:** Pharmaceutical Regulations / Pharmacovigilance (PV) / GMP / Clinical Pharmacology / Health Technology Assessment (HTA)
+- 💬 Ask me about how to bridge clinical healthcare, regulatory intelligence, and Python automation!
